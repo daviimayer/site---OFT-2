@@ -1,0 +1,9 @@
+# Redirecionamento para SPA - todas as rotas devem retornar o index.html
+/*    /index.html   200
+
+# Redirecionar assets estáticos
+/assets/*  /assets/:splat  200
+
+# Garantir que rotas específicas funcionem
+/video/*  /index.html  200
+/module/*  /index.html  200
